@@ -32,7 +32,9 @@ Vérifiez aussi l’adresse du jeu et les cinq caractères du code. Un salon cr�
 
 ## Où sont mes paires personnalisées ?
 
-Revenez dans le navigateur et sur l’appareil où vous aviez choisi **Appliquer**. Ouvrez **Options de partie → Mots et catégories** et vérifiez que l’inclusion de vos paires est cochée. La liste n’est pas synchronisée entre les appareils. [Configurer le tirage](https://github.com/Ayu-Team/Impostor-Game/wiki/Mots-et-cat%C3%A9gories).
+**En ligne**, seul le maître du jeu voit **Préparer mes mots**. Dès quatre personnes connectées, l’hôte peut désigner un MJ ou devenir MJ lui-même. Le MJ retrouve sa liste pour la revanche dans le même onglet et la même variante. Sans MJ, le jeu utilise le dictionnaire.
+
+**En local**, revenez dans le navigateur et sur l’appareil où vous aviez choisi **Appliquer**. Ouvrez **Options de partie → Mots et catégories** et vérifiez que l’inclusion de vos paires est cochée. [Configurer le tirage](https://github.com/Ayu-Team/Impostor-Game/wiki/Mots-et-cat%C3%A9gories).
 
 ## Comment réduire les animations ou désactiver le son ?
 

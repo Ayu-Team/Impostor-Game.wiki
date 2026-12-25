@@ -4,9 +4,13 @@
 2. Choisissez votre pseudo et votre personnage. Fixez la capacité de **3 à 8 joueurs**, hôte compris.
 3. Pour réserver la partie à vos amis, définissez un mot de passe avant de choisir **Créer le salon**.
 4. Appuyez sur **Inviter**. Partagez le lien, montrez le QR code ou donnez le code à cinq caractères. Envoyez le mot de passe séparément.
-5. Ouvrez **Options de partie** pour choisir les règles et les mots. Une fois le groupe réuni, choisissez **Lancer la partie**.
+5. Ouvrez **Options de partie** pour choisir les règles et les catégories. Dès quatre personnes connectées, vous pouvez désigner un **maître du jeu** ou le devenir vous-même. Une fois le groupe réuni, choisissez **Lancer la partie**.
 
 > Même protégé, un salon apparaît dans la liste avec le pseudo de son hôte et son code. Le mot de passe contrôle l’entrée. Le lien et le QR code ne contiennent que l’adresse du jeu et le code du salon.
+
+## Confier les mots au maître du jeu
+
+Seul le MJ peut [préparer une liste de mots personnalisés](https://github.com/Ayu-Team/Impostor-Game/wiki/Mots-et-cat%C3%A9gories). Le tirage utilise alors uniquement cette liste. Le MJ voit toutes les cartes et observe la partie sans jouer ni voter. Prévoyez trois joueurs en plus du MJ, ou quatre avec deux intrus.
 
 ## Rejoindre une partie
 
@@ -35,4 +39,4 @@ Une manche peut continuer sans redistribution. Si un départ laisse moins de tro
 
 L’hôte peut bannir une personne depuis la liste du salon ou depuis le **bouclier** en pleine manche. Vérifiez le pseudo avant de confirmer. L’exclusion est immédiate et vaut pour ce salon. Elle repose sur le pseudo et un identifiant du navigateur, ce qui limite son efficacité si la personne change les deux.
 
-Si l’hôte quitte définitivement le salon, le joueur suivant prend la main. Les [paires personnelles](https://github.com/Ayu-Team/Impostor-Game/wiki/Mots-et-cat%C3%A9gories) de l’ancien hôte sont retirées. Si elles étaient la seule source de mots, le jeu réactive toutes les catégories.
+Si l’hôte quitte définitivement le salon, le joueur suivant prend la main. La liste privée du MJ reste dans son onglet. Si le MJ quitte la partie avant le tirage, le groupe revient au salon. Après la distribution, la manche continue.
